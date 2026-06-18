@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "518222244610",
+    "project_id": "fashionshopadmin",
+    "storage_bucket": "fashionshopadmin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518222244610:android:bb571d45b11cd7fce3701b",
+        "android_client_info": {
+          "package_name": "com.example.ck_fashionshopadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtzpCEyNXQLXoXtLMVuDCnUKBwhHcXl_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
